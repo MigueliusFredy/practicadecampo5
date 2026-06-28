@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO.DESKTOP-S799812\\Desktop\\Ejercicio_de_campo_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{147DBB4A-698B-4BC5-9F99-1B7206A0A270}|ejercicio_de_campo_5_metodos\\ejercicio_de_campo_5_metodos.csproj|c:\\users\\usuario.desktop-s799812\\desktop\\ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{147DBB4A-698B-4BC5-9F99-1B7206A0A270}|ejercicio_de_campo_5_metodos\\ejercicio_de_campo_5_metodos.csproj|solutionrelative:ejercicio_de_campo_5_metodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{147DBB4A-698B-4BC5-9F99-1B7206A0A270}|ejercicio_de_campo_5_metodos\\ejercicio_de_campo_5_metodos.csproj|c:\\users\\usuario.desktop-s799812\\desktop\\ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{147DBB4A-698B-4BC5-9F99-1B7206A0A270}|ejercicio_de_campo_5_metodos\\ejercicio_de_campo_5_metodos.csproj|solutionrelative:ejercicio_de_campo_5_metodos\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO.DESKTOP-S799812\\Desktop\\Ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\Libreria.cs",
+              "RelativeDocumentMoniker": "ejercicio_de_campo_5_metodos\\Libreria.cs",
+              "ToolTip": "C:\\Users\\USUARIO.DESKTOP-S799812\\Desktop\\Ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\Libreria.cs",
+              "RelativeToolTip": "ejercicio_de_campo_5_metodos\\Libreria.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA9wE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:34:08.319Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO.DESKTOP-S799812\\Desktop\\Ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\Program.cs",
+              "RelativeDocumentMoniker": "ejercicio_de_campo_5_metodos\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO.DESKTOP-S799812\\Desktop\\Ejercicio_de_campo_5\\ejercicio_de_campo_5_metodos\\Program.cs",
+              "RelativeToolTip": "ejercicio_de_campo_5_metodos\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T03:31:30.169Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

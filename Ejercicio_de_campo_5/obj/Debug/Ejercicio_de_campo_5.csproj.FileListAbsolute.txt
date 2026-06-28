@@ -1,0 +1,7 @@
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\obj\Debug\Ejercicio_de_campo_5.csproj.AssemblyReference.cache
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\obj\Debug\Ejercicio_de_campo_5.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\bin\Debug\Ejercicio_de_campo_5.exe.config
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\bin\Debug\Ejercicio_de_campo_5.exe
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\bin\Debug\Ejercicio_de_campo_5.pdb
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\obj\Debug\Ejercicio_de_campo_5.exe
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Ejercicio_de_campo_5\Ejercicio_de_campo_5\obj\Debug\Ejercicio_de_campo_5.pdb
